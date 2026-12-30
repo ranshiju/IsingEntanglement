@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ising-entanglement"
+version = "0.1.0"
+description = "Interface capacity, pulse selection and entanglement on Ising networks"
+readme = "README.md"
+authors = [{name = "Shi-Ju Ran"}]
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "scipy>=1.10"]
+
+[project.urls]
+Repository = "https://github.com/ranshiju/IsingEntanglement"
+
+[project.optional-dependencies]
+figures = ["matplotlib>=3.7", "pandas>=2"]
+optimize = ["torch>=2.2"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite the associated manuscript and identify the software revision used."
+title: "IsingEntanglement"
+type: software
+version: "0.1.0"
+repository-code: "https://github.com/ranshiju/IsingEntanglement"
+url: "https://github.com/ranshiju/IsingEntanglement/releases/tag/v0.1.0"
+authors:
+  - family-names: Ran
+    given-names: Shi-Ju
+license: MIT
+abstract: "Computational tools accompanying Interface Capacity and Architectural Replenishment in Entanglement Generation on Ising Networks."
+keywords:
+  - entanglement
+  - Ising model
+  - quantum control
